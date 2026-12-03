@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wonderatlas.github.io/wonder-atlas/sitemap.xml
