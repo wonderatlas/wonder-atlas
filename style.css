@@ -1,0 +1,127 @@
+/* Wonder Atlas — shared stylesheet. Blue, gold and warm orange on light cream. */
+:root {
+  --cream: #fdf8ee;
+  --surface: #ffffff;
+  --ink: #1d2a38;
+  --muted: #4a5a6a;
+  --blue: #14508c;
+  --blue-dark: #0d3a68;
+  --gold: #c9920e;
+  --orange: #d96f26;
+  --border: #e3d9c3;
+  --badge-bg: #eaf2fa;
+  --label-bg: #fdf3e0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+}
+a { color: var(--blue); }
+a:hover, a:focus { color: var(--blue-dark); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.skip-link {
+  position: absolute; left: -999px; top: 0; background: var(--blue);
+  color: #fff; padding: 0.5rem 1rem; z-index: 10;
+}
+.skip-link:focus { left: 0; color: #fff; }
+
+.site-header {
+  text-align: center;
+  padding: 2rem 1rem 1.25rem;
+  border-bottom: 3px solid var(--gold);
+  background: var(--surface);
+}
+.brand {
+  margin: 0; font-size: 2rem; font-weight: 800; letter-spacing: 0.12em;
+  color: var(--blue);
+}
+.tagline { margin: 0.25rem 0 1rem; font-size: 1.1rem; color: var(--orange); font-weight: 600; }
+.site-nav a { margin: 0 0.6rem; font-weight: 600; text-decoration: none; }
+.site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
+
+main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem 2.5rem; }
+.intro h1 { font-size: 1.6rem; color: var(--blue-dark); margin: 0 0 0.5rem; }
+.intro p { max-width: 65ch; color: var(--muted); }
+
+.search-panel { margin: 1.5rem 0; }
+#search-form label { display: block; font-weight: 700; margin-bottom: 0.4rem; }
+#search-input {
+  width: 100%; padding: 0.85rem 1rem; font-size: 1.05rem;
+  border: 2px solid var(--blue); border-radius: 10px; background: var(--surface); color: var(--ink);
+}
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
+.filter-btn {
+  padding: 0.45rem 0.9rem; border-radius: 999px; cursor: pointer;
+  border: 2px solid var(--blue); background: var(--surface); color: var(--blue);
+  font-weight: 600; font-size: 0.95rem;
+}
+.filter-btn:hover { background: var(--badge-bg); }
+.filter-btn.is-active { background: var(--blue); color: #fff; }
+.result-count { color: var(--muted); margin: 0.7rem 0 0; min-height: 1.2em; }
+
+.category { margin-top: 2rem; }
+.category h2 {
+  color: var(--blue-dark); border-bottom: 2px solid var(--gold);
+  padding-bottom: 0.3rem; font-size: 1.35rem;
+}
+.grid {
+  display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-top: 4px solid var(--orange); border-radius: 10px; padding: 1rem 1.1rem;
+  display: flex; flex-direction: column;
+}
+.card h3 { margin: 0 0 0.2rem; font-size: 1.15rem; color: var(--blue-dark); }
+.card-cat { margin: 0 0 0.5rem; color: var(--muted); font-size: 0.9rem; font-weight: 600; }
+.card-desc { margin: 0 0 0.7rem; }
+.card-facts { margin: 0 0 0.7rem; }
+.card-facts div { margin-bottom: 0.45rem; }
+.card-facts dt { font-weight: 700; font-size: 0.85rem; color: var(--blue-dark); }
+.card-facts dd { margin: 0; font-size: 0.95rem; }
+.badge-row { margin: 0 0 0.6rem; }
+.badge {
+  display: inline-block; background: var(--badge-bg); color: var(--blue-dark);
+  border: 1px solid var(--blue); border-radius: 999px;
+  padding: 0.15rem 0.65rem; font-size: 0.82rem; font-weight: 700;
+}
+.referral-label {
+  background: var(--label-bg); border: 1px solid var(--gold); border-radius: 8px;
+  padding: 0.5rem 0.65rem; font-size: 0.85rem; margin: 0 0 0.6rem;
+}
+.official-link { font-weight: 700; margin-top: auto; }
+.card p:last-child { margin-top: auto; }
+.empty { color: var(--muted); font-style: italic; }
+
+.page h1 { color: var(--blue-dark); font-size: 1.6rem; }
+.page h2 { color: var(--blue-dark); margin-top: 1.6rem; }
+.page p, .page li { max-width: 70ch; }
+.score-table { border-collapse: collapse; margin: 1rem 0; background: var(--surface); }
+.score-table th, .score-table td {
+  border: 1px solid var(--border); padding: 0.5rem 0.9rem; text-align: left;
+}
+.score-table th { background: var(--badge-bg); color: var(--blue-dark); }
+.callout {
+  background: var(--label-bg); border-left: 4px solid var(--gold);
+  padding: 0.8rem 1rem; margin: 1rem 0; max-width: 70ch;
+}
+
+.site-footer {
+  border-top: 3px solid var(--gold); background: var(--surface);
+  text-align: center; padding: 1.5rem 1rem; color: var(--muted); font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .brand { font-size: 1.5rem; }
+  .grid { grid-template-columns: 1fr; }
+  .site-nav a { display: inline-block; margin: 0.25rem 0.5rem; }
+}
