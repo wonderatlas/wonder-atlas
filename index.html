@@ -33,61 +33,113 @@
     <h2 id="search-h" class="visually-hidden">Search and filter solutions</h2>
     <form id="search-form" role="search">
       <label for="search-input">Search solutions</label>
-      <input id="search-input" name="q" type="search" placeholder="Try &quot;invoicing&quot;, &quot;AI assistant&quot;, &quot;language learning&quot;&hellip;" autocomplete="off">
+      <input id="search-input" name="q" type="search" placeholder="Try &quot;invoicing&quot;, &quot;meeting transcription&quot;, &quot;language learning&quot;&hellip;" autocomplete="off">
     </form>
-    <div class="filters" role="group" aria-label="Filter by category">
-      <button type="button" class="filter-btn is-active" data-filter="all">All categories</button>
+    <div class="filters" role="group" aria-label="Filter by discovery path">
+      <button type="button" class="filter-btn is-active" data-filter="all">All areas</button>
       <button type="button" class="filter-btn" data-filter="AI &amp; Digital">AI &amp; Digital</button>
       <button type="button" class="filter-btn" data-filter="Work &amp; Productivity">Work &amp; Productivity</button>
       <button type="button" class="filter-btn" data-filter="Learning">Learning</button>
       <button type="button" class="filter-btn" data-filter="Products">Products</button>
       <button type="button" class="filter-btn" data-filter="Services">Services</button>
     </div>
+    <div class="filter-selects">
+      <p class="filter-field">
+        <label for="category-select">Filter by category</label>
+        <select id="category-select">
+          <option value="all">All categories</option>
+          <option value="AI Assistants &amp; Chatbots">AI Assistants &amp; Chatbots (AI &amp; Digital)</option>
+          <option value="AI Search &amp; Research">AI Search &amp; Research (AI &amp; Digital)</option>
+          <option value="AI Writing &amp; Editing">AI Writing &amp; Editing (AI &amp; Digital)</option>
+          <option value="Design &amp; Creative Media">Design &amp; Creative Media (AI &amp; Digital)</option>
+          <option value="AI Meeting Notes &amp; Transcription">AI Meeting Notes &amp; Transcription (AI &amp; Digital)</option>
+          <option value="Workflow Automation">Workflow Automation (AI &amp; Digital)</option>
+          <option value="Project Management">Project Management (Work &amp; Productivity)</option>
+          <option value="Task Management &amp; To-Do">Task Management &amp; To-Do (Work &amp; Productivity)</option>
+          <option value="Notes, Docs &amp; Knowledge Bases">Notes, Docs &amp; Knowledge Bases (Work &amp; Productivity)</option>
+          <option value="Databases &amp; No-Code Apps">Databases &amp; No-Code Apps (Work &amp; Productivity)</option>
+          <option value="Team Communication &amp; Chat">Team Communication &amp; Chat (Work &amp; Productivity)</option>
+          <option value="Video Meetings &amp; Conferencing">Video Meetings &amp; Conferencing (Work &amp; Productivity)</option>
+          <option value="Video Messaging &amp; Screen Recording">Video Messaging &amp; Screen Recording (Work &amp; Productivity)</option>
+          <option value="Accounting &amp; Invoicing">Accounting &amp; Invoicing (Work &amp; Productivity)</option>
+          <option value="Online Courses &amp; MOOCs">Online Courses &amp; MOOCs (Learning)</option>
+          <option value="Language Learning">Language Learning (Learning)</option>
+          <option value="Creative Skills Classes">Creative Skills Classes (Learning)</option>
+          <option value="Scheduling &amp; Booking">Scheduling &amp; Booking (Services)</option>
+          <option value="Email Marketing">Email Marketing (Services)</option>
+          <option value="Social Media Management">Social Media Management (Services)</option>
+          <option value="CRM &amp; Marketing Platforms">CRM &amp; Marketing Platforms (Services)</option>
+          <option value="Freelance Marketplaces">Freelance Marketplaces (Services)</option>
+          <option value="E-commerce &amp; Online Stores">E-commerce &amp; Online Stores (Services)</option>
+          <option value="Payments &amp; Checkout">Payments &amp; Checkout (Services)</option>
+        </select>
+      </p>
+      <p class="filter-field">
+        <label for="function-select">Filter by function — what the tool does</label>
+        <select id="function-select">
+          <option value="all">All functions</option>
+          <option value="accounting">Accounting</option>
+          <option value="ai-chat">AI chat</option>
+          <option value="ai-research">AI research</option>
+          <option value="ai-summarization">AI summarisation</option>
+          <option value="ai-writing">AI writing</option>
+          <option value="app-integration">App integration</option>
+          <option value="appointment-scheduling">Appointment scheduling</option>
+          <option value="calendar-management">Calendar management</option>
+          <option value="certificates">Certificates</option>
+          <option value="code-assistance">Code assistance</option>
+          <option value="crm">CRM</option>
+          <option value="database-management">Database management</option>
+          <option value="document-collaboration">Document collaboration</option>
+          <option value="email-campaigns">Email campaigns</option>
+          <option value="expense-tracking">Expense tracking</option>
+          <option value="file-sharing">File sharing</option>
+          <option value="form-building">Form building</option>
+          <option value="freelance-hiring">Freelance hiring</option>
+          <option value="goal-tracking">Goal tracking</option>
+          <option value="grammar-checking">Grammar checking</option>
+          <option value="graphic-design">Graphic design</option>
+          <option value="image-generation">Image generation</option>
+          <option value="invoicing">Invoicing</option>
+          <option value="knowledge-base">Knowledge base</option>
+          <option value="language-learning">Language learning</option>
+          <option value="lead-management">Lead management</option>
+          <option value="live-chat">Live chat</option>
+          <option value="marketing-automation">Marketing automation</option>
+          <option value="meeting-notes">Meeting notes</option>
+          <option value="meeting-transcription">Meeting transcription</option>
+          <option value="note-taking">Note-taking</option>
+          <option value="online-courses">Online courses</option>
+          <option value="online-store">Online store</option>
+          <option value="payment-processing">Payment processing</option>
+          <option value="point-of-sale">Point of sale</option>
+          <option value="practice-exercises">Practice exercises</option>
+          <option value="presentation-design">Presentation design</option>
+          <option value="project-tracking">Project tracking</option>
+          <option value="screen-recording">Screen recording</option>
+          <option value="skill-classes">Skill classes</option>
+          <option value="social-media-analytics">Social media analytics</option>
+          <option value="social-media-scheduling">Social media scheduling</option>
+          <option value="task-management">Task management</option>
+          <option value="team-chat">Team chat</option>
+          <option value="time-tracking">Time tracking</option>
+          <option value="video-editing">Video editing</option>
+          <option value="video-hosting">Video hosting</option>
+          <option value="video-meetings">Video meetings</option>
+          <option value="workflow-automation">Workflow automation</option>
+        </select>
+      </p>
+    </div>
     <p id="result-count" class="result-count" role="status" aria-live="polite"></p>
   </section>
   <div id="listings">
-<section class="category" id="ai-digital" aria-labelledby="h-ai-digital">
-  <h2 id="h-ai-digital">AI &amp; Digital</h2>
+<section class="category" id="cat-ai-assistants-chatbots" aria-labelledby="h-cat-ai-assistants-chatbots">
+  <p class="path-label">AI &amp; Digital</p>
+  <h2 id="h-cat-ai-assistants-chatbots">AI Assistants &amp; Chatbots</h2>
   <div class="grid">
-<article class="card" data-category="AI &amp; Digital" data-search="canva drag-and-drop online design platform for graphics, presentations, documents and video design">
-  <h3>Canva</h3>
-  <p class="card-cat">AI &amp; Digital &middot; Design</p>
-  <p class="card-desc">Drag-and-drop online design platform for graphics, presentations, documents and video</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - $0/month for one person: 1.6M+ templates and 4.7M+ elements, 1 Brand Kit (maximum 3 colours), limited access to AI tools</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p><a class="official-link" href="https://www.canva.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="AI &amp; Digital" data-search="zapier automation platform that connects apps and automates workflows (zaps) without code automation">
-  <h3>Zapier</h3>
-  <p class="card-cat">AI &amp; Digital &middot; Automation</p>
-  <p class="card-desc">Automation platform that connects apps and automates workflows (Zaps) without code</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - free forever at $0/month: 100 tasks per month, two-step Zaps, unlimited Zaps, Tables and Forms</dd></div>
-    <div><dt>Paid from</dt><dd>$19.99 USD</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p><a class="official-link" href="https://zapier.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="AI &amp; Digital" data-search="grammarly ai writing assistant that checks spelling, grammar and tone writing assistant">
-  <h3>Grammarly</h3>
-  <p class="card-cat">AI &amp; Digital &middot; Writing assistant</p>
-  <p class="card-desc">AI writing assistant that checks spelling, grammar and tone</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - $0 USD/month: write without spelling and grammar mistakes, see your writing tone, generate text with 100 AI prompts per month</dd></div>
-    <div><dt>Paid from</dt><dd>$12 USD (per member/month billed annually — $144/year; monthly billing is $30/month)</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p class="referral-label">Referral link: we may earn a commission at no extra cost to you. This does not affect our ranking.</p>
-  <p><a class="official-link" href="https://www.grammarly.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="AI &amp; Digital" data-search="chatgpt conversational ai assistant for writing, analysis, coding and everyday questions ai assistant">
+<article class="card" data-path="AI &amp; Digital" data-category="AI Assistants &amp; Chatbots" data-functions="ai-chat ai-writing image-generation code-assistance" data-search="chatgpt conversational ai assistant for writing, analysis, coding and everyday questions ai assistant ai assistants &amp; chatbots ai chat ai writing image generation code assistance">
   <h3>ChatGPT</h3>
-  <p class="card-cat">AI &amp; Digital &middot; AI assistant</p>
+  <p class="card-cat">AI &amp; Digital &middot; AI Assistants &amp; Chatbots</p>
   <p class="card-desc">Conversational AI assistant for writing, analysis, coding and everyday questions</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Free plan $0/month: text chats, with limited messages with uploads and limited advanced features</dd></div>
@@ -95,23 +147,12 @@
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="ai-chat">AI chat</button> <button type="button" class="tag-chip" data-function="ai-writing">AI writing</button> <button type="button" class="tag-chip" data-function="image-generation">Image generation</button> <button type="button" class="tag-chip" data-function="code-assistance">Code assistance</button></p>
   <p><a class="official-link" href="https://chatgpt.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="AI &amp; Digital" data-search="perplexity ai answer engine that responds to questions with cited web sources ai search &amp; research">
-  <h3>Perplexity</h3>
-  <p class="card-cat">AI &amp; Digital &middot; AI search &amp; research</p>
-  <p class="card-desc">AI answer engine that responds to questions with cited web sources</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - Free (Standard) plan: practically unlimited basic searches, very limited Pro Searches (3/day), 1 Research query per month, basic file uploads</dd></div>
-    <div><dt>Paid from</dt><dd>$20 USD (billed monthly)</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p><a class="official-link" href="https://www.perplexity.ai" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="AI &amp; Digital" data-search="claude ai assistant by anthropic for writing, research, analysis and coding ai assistant">
+<article class="card" data-path="AI &amp; Digital" data-category="AI Assistants &amp; Chatbots" data-functions="ai-chat ai-writing ai-research code-assistance" data-search="claude ai assistant by anthropic for writing, research, analysis and coding ai assistant ai assistants &amp; chatbots ai chat ai writing ai research code assistance">
   <h3>Claude</h3>
-  <p class="card-cat">AI &amp; Digital &middot; AI assistant</p>
+  <p class="card-cat">AI &amp; Digital &middot; AI Assistants &amp; Chatbots</p>
   <p class="card-desc">AI assistant by Anthropic for writing, research, analysis and coding</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Free plan $0: chat on web, desktop and mobile with limited usage, web search, memory, connectors and Artifacts</dd></div>
@@ -119,11 +160,75 @@
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="ai-chat">AI chat</button> <button type="button" class="tag-chip" data-function="ai-writing">AI writing</button> <button type="button" class="tag-chip" data-function="ai-research">AI research</button> <button type="button" class="tag-chip" data-function="code-assistance">Code assistance</button></p>
   <p><a class="official-link" href="https://claude.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="AI &amp; Digital" data-search="otter.ai ai meeting assistant that records, transcribes and summarises meetings and conversations meeting transcription">
+  </div>
+</section>
+<section class="category" id="cat-ai-search-research" aria-labelledby="h-cat-ai-search-research">
+  <p class="path-label">AI &amp; Digital</p>
+  <h2 id="h-cat-ai-search-research">AI Search &amp; Research</h2>
+  <div class="grid">
+<article class="card" data-path="AI &amp; Digital" data-category="AI Search &amp; Research" data-functions="ai-research ai-chat image-generation" data-search="perplexity ai answer engine that responds to questions with cited web sources ai search &amp; research ai search &amp; research ai research ai chat image generation">
+  <h3>Perplexity</h3>
+  <p class="card-cat">AI &amp; Digital &middot; AI Search &amp; Research</p>
+  <p class="card-desc">AI answer engine that responds to questions with cited web sources</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - Free (Standard) plan: practically unlimited basic searches, very limited Pro Searches (3/day), 1 Research query per month, basic file uploads</dd></div>
+    <div><dt>Paid from</dt><dd>$20 USD (billed monthly)</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="ai-research">AI research</button> <button type="button" class="tag-chip" data-function="ai-chat">AI chat</button> <button type="button" class="tag-chip" data-function="image-generation">Image generation</button></p>
+  <p><a class="official-link" href="https://www.perplexity.ai" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-ai-writing-editing" aria-labelledby="h-cat-ai-writing-editing">
+  <p class="path-label">AI &amp; Digital</p>
+  <h2 id="h-cat-ai-writing-editing">AI Writing &amp; Editing</h2>
+  <div class="grid">
+<article class="card" data-path="AI &amp; Digital" data-category="AI Writing &amp; Editing" data-functions="grammar-checking ai-writing" data-search="grammarly ai writing assistant that checks spelling, grammar and tone writing assistant ai writing &amp; editing grammar checking ai writing">
+  <h3>Grammarly</h3>
+  <p class="card-cat">AI &amp; Digital &middot; AI Writing &amp; Editing</p>
+  <p class="card-desc">AI writing assistant that checks spelling, grammar and tone</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - $0 USD/month: write without spelling and grammar mistakes, see your writing tone, generate text with 100 AI prompts per month</dd></div>
+    <div><dt>Paid from</dt><dd>$12 USD (per member/month billed annually — $144/year; monthly billing is $30/month)</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="grammar-checking">Grammar checking</button> <button type="button" class="tag-chip" data-function="ai-writing">AI writing</button></p>
+  <p class="referral-label">Ad — Referral link: we earn a commission if you buy through this link. This does not affect our ranking.</p>
+  <p><a class="official-link" href="https://www.grammarly.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-design-creative-media" aria-labelledby="h-cat-design-creative-media">
+  <p class="path-label">AI &amp; Digital</p>
+  <h2 id="h-cat-design-creative-media">Design &amp; Creative Media</h2>
+  <div class="grid">
+<article class="card" data-path="AI &amp; Digital" data-category="Design &amp; Creative Media" data-functions="graphic-design presentation-design video-editing image-generation" data-search="canva drag-and-drop online design platform for graphics, presentations, documents and video design design &amp; creative media graphic design presentation design video editing image generation">
+  <h3>Canva</h3>
+  <p class="card-cat">AI &amp; Digital &middot; Design &amp; Creative Media</p>
+  <p class="card-desc">Drag-and-drop online design platform for graphics, presentations, documents and video</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - $0/month for one person: 1.6M+ templates and 4.7M+ elements, 1 Brand Kit (maximum 3 colours), limited access to AI tools</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="graphic-design">Graphic design</button> <button type="button" class="tag-chip" data-function="presentation-design">Presentation design</button> <button type="button" class="tag-chip" data-function="video-editing">Video editing</button> <button type="button" class="tag-chip" data-function="image-generation">Image generation</button></p>
+  <p><a class="official-link" href="https://www.canva.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-ai-meeting-notes-transcription" aria-labelledby="h-cat-ai-meeting-notes-transcription">
+  <p class="path-label">AI &amp; Digital</p>
+  <h2 id="h-cat-ai-meeting-notes-transcription">AI Meeting Notes &amp; Transcription</h2>
+  <div class="grid">
+<article class="card" data-path="AI &amp; Digital" data-category="AI Meeting Notes &amp; Transcription" data-functions="meeting-transcription ai-summarization meeting-notes" data-search="otter.ai ai meeting assistant that records, transcribes and summarises meetings and conversations meeting transcription ai meeting notes &amp; transcription meeting transcription ai summarisation meeting notes">
   <h3>Otter.ai</h3>
-  <p class="card-cat">AI &amp; Digital &middot; Meeting transcription</p>
+  <p class="card-cat">AI &amp; Digital &middot; AI Meeting Notes &amp; Transcription</p>
   <p class="card-desc">AI meeting assistant that records, transcribes and summarises meetings and conversations</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Basic plan: 300 transcription minutes per user per month, max 30 minutes per conversation, 3 lifetime file imports</dd></div>
@@ -132,54 +237,37 @@
     <div><dt>Last checked</dt><dd>2026-12-05</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="meeting-transcription">Meeting transcription</button> <button type="button" class="tag-chip" data-function="ai-summarization">AI summarisation</button> <button type="button" class="tag-chip" data-function="meeting-notes">Meeting notes</button></p>
   <p><a class="official-link" href="https://otter.ai" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-
   </div>
 </section>
-<section class="category" id="work-productivity" aria-labelledby="h-work-productivity">
-  <h2 id="h-work-productivity">Work &amp; Productivity</h2>
+<section class="category" id="cat-workflow-automation" aria-labelledby="h-cat-workflow-automation">
+  <p class="path-label">AI &amp; Digital</p>
+  <h2 id="h-cat-workflow-automation">Workflow Automation</h2>
   <div class="grid">
-<article class="card" data-category="Work &amp; Productivity" data-search="notion all-in-one workspace for notes, docs, wikis, databases and project tracking notes &amp; documents">
-  <h3>Notion</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Notes &amp; documents</p>
-  <p class="card-desc">All-in-one workspace for notes, docs, wikis, databases and project tracking</p>
+<article class="card" data-path="AI &amp; Digital" data-category="Workflow Automation" data-functions="workflow-automation app-integration form-building" data-search="zapier automation platform that connects apps and automates workflows (zaps) without code automation workflow automation workflow automation app integration form building">
+  <h3>Zapier</h3>
+  <p class="card-cat">AI &amp; Digital &middot; Workflow Automation</p>
+  <p class="card-desc">Automation platform that connects apps and automates workflows (Zaps) without code</p>
   <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - Free plan for individuals: pages and blocks, databases, basic forms and sites, Notion Calendar; 512 MB total file storage per workspace</dd></div>
-    <div><dt>Paid from</dt><dd>$10 USD (per member/month billed annually)</dd></div>
+    <div><dt>Free tier</dt><dd>Yes - free forever at $0/month: 100 tasks per month, two-step Zaps, unlimited Zaps, Tables and Forms</dd></div>
+    <div><dt>Paid from</dt><dd>$19.99 USD</dd></div>
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
-  <p class="referral-label">Referral link: we may earn a commission at no extra cost to you. This does not affect our ranking.</p>
-  <p><a class="official-link" href="https://www.notion.com" target="_blank" rel="noopener">Visit official website</a></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="workflow-automation">Workflow automation</button> <button type="button" class="tag-chip" data-function="app-integration">App integration</button> <button type="button" class="tag-chip" data-function="form-building">Form building</button></p>
+  <p><a class="official-link" href="https://zapier.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="Work &amp; Productivity" data-search="trello visual task management tool using boards, lists and cards task management">
-  <h3>Trello</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Task management</p>
-  <p class="card-desc">Visual task management tool using boards, lists and cards</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - $0: up to 10 collaborators per Workspace, unlimited cards, up to 10 boards per Workspace, unlimited storage at 10 MB per file</dd></div>
-    <div><dt>Paid from</dt><dd>$5 USD</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p><a class="official-link" href="https://trello.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="Work &amp; Productivity" data-search="wave accounting and invoicing software for small businesses, freelancers and contractors invoicing &amp; accounting">
-  <h3>Wave</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Invoicing &amp; accounting</p>
-  <p class="card-desc">Accounting and invoicing software for small businesses, freelancers and contractors</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - Starter plan is free and includes basic accounting and invoicing features</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p class="referral-label">Referral link: we may earn a commission at no extra cost to you. This does not affect our ranking.</p>
-  <p><a class="official-link" href="https://www.waveapps.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="Work &amp; Productivity" data-search="asana work management platform for tracking projects, tasks and team goals project management">
+  </div>
+</section>
+<section class="category" id="cat-project-management" aria-labelledby="h-cat-project-management">
+  <p class="path-label">Work &amp; Productivity</p>
+  <h2 id="h-cat-project-management">Project Management</h2>
+  <div class="grid">
+<article class="card" data-path="Work &amp; Productivity" data-category="Project Management" data-functions="project-tracking task-management goal-tracking" data-search="asana work management platform for tracking projects, tasks and team goals project management project management project tracking task management goal tracking">
   <h3>Asana</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Project management</p>
+  <p class="card-cat">Work &amp; Productivity &middot; Project Management</p>
   <p class="card-desc">Work management platform for tracking projects, tasks and team goals</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Personal plan $0 free forever: 2 users, unlimited tasks and projects</dd></div>
@@ -187,65 +275,13 @@
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
-  <p class="referral-label">Referral link: we may earn a commission at no extra cost to you. This does not affect our ranking.</p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="project-tracking">Project tracking</button> <button type="button" class="tag-chip" data-function="task-management">Task management</button> <button type="button" class="tag-chip" data-function="goal-tracking">Goal tracking</button></p>
+  <p class="referral-label">Ad — Referral link: we earn a commission if you buy through this link. This does not affect our ranking.</p>
   <p><a class="official-link" href="https://asana.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="Work &amp; Productivity" data-search="todoist task manager and to-do list app for individuals and small teams task management">
-  <h3>Todoist</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Task management</p>
-  <p class="card-desc">Task manager and to-do list app for individuals and small teams</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - Beginner plan free: 5 personal projects, 3 filter views, 1-week activity history, 5 MB file uploads</dd></div>
-    <div><dt>Paid from</dt><dd>$7 USD (per month billed monthly)</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p class="referral-label">Referral link: we may earn a commission at no extra cost to you. This does not affect our ranking.</p>
-  <p><a class="official-link" href="https://www.todoist.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="Work &amp; Productivity" data-search="airtable spreadsheet-style relational database platform for building custom apps and workflows databases &amp; no-code apps">
-  <h3>Airtable</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Databases &amp; no-code apps</p>
-  <p class="card-desc">Spreadsheet-style relational database platform for building custom apps and workflows</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - Free plan: 1,000 records per base, 1 GB attachment storage per base, 100 automation runs per workspace per month, 1,000 API calls per workspace per month</dd></div>
-    <div><dt>Paid from</dt><dd>$20 USD (per collaborator/month billed annually)</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p><a class="official-link" href="https://www.airtable.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="Work &amp; Productivity" data-search="loom async video messaging tool for recording and sharing screen and camera videos video communication">
-  <h3>Loom</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Video communication</p>
-  <p class="card-desc">Async video messaging tool for recording and sharing screen and camera videos</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - Starter at $0: up to 25 videos per person, 5-minute recording length, up to 50 workspace members, transcriptions in 50+ languages</dd></div>
-    <div><dt>Paid from</dt><dd>$18 USD (per user/month)</dd></div>
-    <div><dt>Score</dt><dd>81 / 100</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-04</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p><a class="official-link" href="https://www.loom.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-
-<article class="card" data-category="Work &amp; Productivity" data-search="freshbooks cloud accounting and invoicing software for freelancers and small businesses invoicing &amp; accounting">
-  <h3>FreshBooks</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Invoicing &amp; accounting</p>
-  <p class="card-desc">Cloud accounting and invoicing software for freelancers and small businesses</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>No free plan - paid plans (Lite, Plus, Premium) with a free trial and 30-day money-back guarantee</dd></div>
-    <div><dt>Paid from</dt><dd>$23 USD (per month, list price)</dd></div>
-    <div><dt>Score</dt><dd>71 / 100</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-05</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p><a class="official-link" href="https://www.freshbooks.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-
-<article class="card" data-category="Work &amp; Productivity" data-search="clickup all-in-one productivity platform combining tasks, docs, goals and chat project management">
+<article class="card" data-path="Work &amp; Productivity" data-category="Project Management" data-functions="project-tracking task-management document-collaboration time-tracking team-chat" data-search="clickup all-in-one productivity platform combining tasks, docs, goals and chat project management project management project tracking task management document collaboration time tracking team chat">
   <h3>ClickUp</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Project management</p>
+  <p class="card-cat">Work &amp; Productivity &middot; Project Management</p>
   <p class="card-desc">All-in-one productivity platform combining tasks, docs, goals and chat</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Free Forever at $0: unlimited tasks and subtasks, unlimited free members, collaborative docs, Kanban boards, 60 MB storage</dd></div>
@@ -254,12 +290,12 @@
     <div><dt>Last checked</dt><dd>2026-12-05</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="project-tracking">Project tracking</button> <button type="button" class="tag-chip" data-function="task-management">Task management</button> <button type="button" class="tag-chip" data-function="document-collaboration">Document collaboration</button> <button type="button" class="tag-chip" data-function="time-tracking">Time tracking</button> <button type="button" class="tag-chip" data-function="team-chat">Team chat</button></p>
   <p><a class="official-link" href="https://clickup.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-
-<article class="card" data-category="Work &amp; Productivity" data-search="monday.com work management platform using visual boards to plan and track projects and workflows project management">
+<article class="card" data-path="Work &amp; Productivity" data-category="Project Management" data-functions="project-tracking task-management workflow-automation crm" data-search="monday.com work management platform using visual boards to plan and track projects and workflows project management project management project tracking task management workflow automation crm">
   <h3>monday.com</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Project management</p>
+  <p class="card-cat">Work &amp; Productivity &middot; Project Management</p>
   <p class="card-desc">Work management platform using visual boards to plan and track projects and workflows</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - free plan of monday work management, ideal for freelancers and individual professionals</dd></div>
@@ -268,12 +304,90 @@
     <div><dt>Last checked</dt><dd>2026-12-05</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="project-tracking">Project tracking</button> <button type="button" class="tag-chip" data-function="task-management">Task management</button> <button type="button" class="tag-chip" data-function="workflow-automation">Workflow automation</button> <button type="button" class="tag-chip" data-function="crm">CRM</button></p>
   <p><a class="official-link" href="https://monday.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-
-<article class="card" data-category="Work &amp; Productivity" data-search="slack team messaging platform with channels, direct messages, huddles and app integrations team communication">
+  </div>
+</section>
+<section class="category" id="cat-task-management-to-do" aria-labelledby="h-cat-task-management-to-do">
+  <p class="path-label">Work &amp; Productivity</p>
+  <h2 id="h-cat-task-management-to-do">Task Management &amp; To-Do</h2>
+  <div class="grid">
+<article class="card" data-path="Work &amp; Productivity" data-category="Task Management &amp; To-Do" data-functions="task-management project-tracking" data-search="trello visual task management tool using boards, lists and cards task management task management &amp; to-do task management project tracking">
+  <h3>Trello</h3>
+  <p class="card-cat">Work &amp; Productivity &middot; Task Management &amp; To-Do</p>
+  <p class="card-desc">Visual task management tool using boards, lists and cards</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - $0: up to 10 collaborators per Workspace, unlimited cards, up to 10 boards per Workspace, unlimited storage at 10 MB per file</dd></div>
+    <div><dt>Paid from</dt><dd>$5 USD</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="task-management">Task management</button> <button type="button" class="tag-chip" data-function="project-tracking">Project tracking</button></p>
+  <p><a class="official-link" href="https://trello.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+<article class="card" data-path="Work &amp; Productivity" data-category="Task Management &amp; To-Do" data-functions="task-management" data-search="todoist task manager and to-do list app for individuals and small teams task management task management &amp; to-do task management">
+  <h3>Todoist</h3>
+  <p class="card-cat">Work &amp; Productivity &middot; Task Management &amp; To-Do</p>
+  <p class="card-desc">Task manager and to-do list app for individuals and small teams</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - Beginner plan free: 5 personal projects, 3 filter views, 1-week activity history, 5 MB file uploads</dd></div>
+    <div><dt>Paid from</dt><dd>$7 USD (per month billed monthly)</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="task-management">Task management</button></p>
+  <p class="referral-label">Ad — Referral link: we earn a commission if you buy through this link. This does not affect our ranking.</p>
+  <p><a class="official-link" href="https://www.todoist.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-notes-docs-knowledge-bases" aria-labelledby="h-cat-notes-docs-knowledge-bases">
+  <p class="path-label">Work &amp; Productivity</p>
+  <h2 id="h-cat-notes-docs-knowledge-bases">Notes, Docs &amp; Knowledge Bases</h2>
+  <div class="grid">
+<article class="card" data-path="Work &amp; Productivity" data-category="Notes, Docs &amp; Knowledge Bases" data-functions="note-taking document-collaboration knowledge-base database-management form-building" data-search="notion all-in-one workspace for notes, docs, wikis, databases and project tracking notes &amp; documents notes, docs &amp; knowledge bases note-taking document collaboration knowledge base database management form building">
+  <h3>Notion</h3>
+  <p class="card-cat">Work &amp; Productivity &middot; Notes, Docs &amp; Knowledge Bases</p>
+  <p class="card-desc">All-in-one workspace for notes, docs, wikis, databases and project tracking</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - Free plan for individuals: pages and blocks, databases, basic forms and sites, Notion Calendar; 512 MB total file storage per workspace</dd></div>
+    <div><dt>Paid from</dt><dd>$10 USD (per member/month billed annually)</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="note-taking">Note-taking</button> <button type="button" class="tag-chip" data-function="document-collaboration">Document collaboration</button> <button type="button" class="tag-chip" data-function="knowledge-base">Knowledge base</button> <button type="button" class="tag-chip" data-function="database-management">Database management</button> <button type="button" class="tag-chip" data-function="form-building">Form building</button></p>
+  <p class="referral-label">Ad — Referral link: we earn a commission if you buy through this link. This does not affect our ranking.</p>
+  <p><a class="official-link" href="https://www.notion.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-databases-no-code-apps" aria-labelledby="h-cat-databases-no-code-apps">
+  <p class="path-label">Work &amp; Productivity</p>
+  <h2 id="h-cat-databases-no-code-apps">Databases &amp; No-Code Apps</h2>
+  <div class="grid">
+<article class="card" data-path="Work &amp; Productivity" data-category="Databases &amp; No-Code Apps" data-functions="database-management form-building workflow-automation app-integration" data-search="airtable spreadsheet-style relational database platform for building custom apps and workflows databases &amp; no-code apps databases &amp; no-code apps database management form building workflow automation app integration">
+  <h3>Airtable</h3>
+  <p class="card-cat">Work &amp; Productivity &middot; Databases &amp; No-Code Apps</p>
+  <p class="card-desc">Spreadsheet-style relational database platform for building custom apps and workflows</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - Free plan: 1,000 records per base, 1 GB attachment storage per base, 100 automation runs per workspace per month, 1,000 API calls per workspace per month</dd></div>
+    <div><dt>Paid from</dt><dd>$20 USD (per collaborator/month billed annually)</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="database-management">Database management</button> <button type="button" class="tag-chip" data-function="form-building">Form building</button> <button type="button" class="tag-chip" data-function="workflow-automation">Workflow automation</button> <button type="button" class="tag-chip" data-function="app-integration">App integration</button></p>
+  <p><a class="official-link" href="https://www.airtable.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-team-communication-chat" aria-labelledby="h-cat-team-communication-chat">
+  <p class="path-label">Work &amp; Productivity</p>
+  <h2 id="h-cat-team-communication-chat">Team Communication &amp; Chat</h2>
+  <div class="grid">
+<article class="card" data-path="Work &amp; Productivity" data-category="Team Communication &amp; Chat" data-functions="team-chat file-sharing video-meetings app-integration" data-search="slack team messaging platform with channels, direct messages, huddles and app integrations team communication team communication &amp; chat team chat file sharing video meetings app integration">
   <h3>Slack</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Team communication</p>
+  <p class="card-cat">Work &amp; Productivity &middot; Team Communication &amp; Chat</p>
   <p class="card-desc">Team messaging platform with channels, direct messages, huddles and app integrations</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Free at $0 forever: 90 days of message history, up to 10 apps, 1:1 huddles, 1:1 external messages via Slack Connect</dd></div>
@@ -282,12 +396,18 @@
     <div><dt>Last checked</dt><dd>2026-12-04</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="team-chat">Team chat</button> <button type="button" class="tag-chip" data-function="file-sharing">File sharing</button> <button type="button" class="tag-chip" data-function="video-meetings">Video meetings</button> <button type="button" class="tag-chip" data-function="app-integration">App integration</button></p>
   <p><a class="official-link" href="https://slack.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-
-<article class="card" data-category="Work &amp; Productivity" data-search="zoom video meetings and workplace communication platform (zoom workplace) video meetings">
+  </div>
+</section>
+<section class="category" id="cat-video-meetings-conferencing" aria-labelledby="h-cat-video-meetings-conferencing">
+  <p class="path-label">Work &amp; Productivity</p>
+  <h2 id="h-cat-video-meetings-conferencing">Video Meetings &amp; Conferencing</h2>
+  <div class="grid">
+<article class="card" data-path="Work &amp; Productivity" data-category="Video Meetings &amp; Conferencing" data-functions="video-meetings team-chat ai-summarization appointment-scheduling" data-search="zoom video meetings and workplace communication platform (zoom workplace) video meetings video meetings &amp; conferencing video meetings team chat ai summarisation appointment scheduling">
   <h3>Zoom</h3>
-  <p class="card-cat">Work &amp; Productivity &middot; Video meetings</p>
+  <p class="card-cat">Work &amp; Productivity &middot; Video Meetings &amp; Conferencing</p>
   <p class="card-desc">Video meetings and workplace communication platform (Zoom Workplace)</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Basic plan: meetings up to 40 minutes with 100 participants, Team Chat, 1 personal booking page, 3 editable whiteboards</dd></div>
@@ -296,39 +416,83 @@
     <div><dt>Last checked</dt><dd>2026-12-04</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="video-meetings">Video meetings</button> <button type="button" class="tag-chip" data-function="team-chat">Team chat</button> <button type="button" class="tag-chip" data-function="ai-summarization">AI summarisation</button> <button type="button" class="tag-chip" data-function="appointment-scheduling">Appointment scheduling</button></p>
   <p><a class="official-link" href="https://www.zoom.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-
   </div>
 </section>
-<section class="category" id="learning" aria-labelledby="h-learning">
-  <h2 id="h-learning">Learning</h2>
+<section class="category" id="cat-video-messaging-screen-recording" aria-labelledby="h-cat-video-messaging-screen-recording">
+  <p class="path-label">Work &amp; Productivity</p>
+  <h2 id="h-cat-video-messaging-screen-recording">Video Messaging &amp; Screen Recording</h2>
   <div class="grid">
-<article class="card" data-category="Learning" data-search="duolingo gamified language-learning app with short daily lessons language learning">
-  <h3>Duolingo</h3>
-  <p class="card-cat">Learning &middot; Language learning</p>
-  <p class="card-desc">Gamified language-learning app with short daily lessons</p>
+<article class="card" data-path="Work &amp; Productivity" data-category="Video Messaging &amp; Screen Recording" data-functions="screen-recording video-hosting meeting-transcription" data-search="loom async video messaging tool for recording and sharing screen and camera videos video communication video messaging &amp; screen recording screen recording video hosting meeting transcription">
+  <h3>Loom</h3>
+  <p class="card-cat">Work &amp; Productivity &middot; Video Messaging &amp; Screen Recording</p>
+  <p class="card-desc">Async video messaging tool for recording and sharing screen and camera videos</p>
   <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - all language courses are free; free tier includes ads and a daily energy limit</dd></div>
+    <div><dt>Free tier</dt><dd>Yes - Starter at $0: up to 25 videos per person, 5-minute recording length, up to 50 workspace members, transcriptions in 50+ languages</dd></div>
+    <div><dt>Paid from</dt><dd>$18 USD (per user/month)</dd></div>
+    <div><dt>Score</dt><dd>81 / 100</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-04</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="screen-recording">Screen recording</button> <button type="button" class="tag-chip" data-function="video-hosting">Video hosting</button> <button type="button" class="tag-chip" data-function="meeting-transcription">Meeting transcription</button></p>
+  <p><a class="official-link" href="https://www.loom.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-accounting-invoicing" aria-labelledby="h-cat-accounting-invoicing">
+  <p class="path-label">Work &amp; Productivity</p>
+  <h2 id="h-cat-accounting-invoicing">Accounting &amp; Invoicing</h2>
+  <div class="grid">
+<article class="card" data-path="Work &amp; Productivity" data-category="Accounting &amp; Invoicing" data-functions="invoicing accounting payment-processing" data-search="wave accounting and invoicing software for small businesses, freelancers and contractors invoicing &amp; accounting accounting &amp; invoicing invoicing accounting payment processing">
+  <h3>Wave</h3>
+  <p class="card-cat">Work &amp; Productivity &middot; Accounting &amp; Invoicing</p>
+  <p class="card-desc">Accounting and invoicing software for small businesses, freelancers and contractors</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - Starter plan is free and includes basic accounting and invoicing features</dd></div>
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
-  <p><a class="official-link" href="https://www.duolingo.com" target="_blank" rel="noopener">Visit official website</a></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="invoicing">Invoicing</button> <button type="button" class="tag-chip" data-function="accounting">Accounting</button> <button type="button" class="tag-chip" data-function="payment-processing">Payment processing</button></p>
+  <p class="referral-label">Ad — Referral link: we earn a commission if you buy through this link. This does not affect our ranking.</p>
+  <p><a class="official-link" href="https://www.waveapps.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="Learning" data-search="khan academy free nonprofit learning platform with courses, lessons and practice across school subjects online courses">
+<article class="card" data-path="Work &amp; Productivity" data-category="Accounting &amp; Invoicing" data-functions="invoicing accounting expense-tracking time-tracking payment-processing" data-search="freshbooks cloud accounting and invoicing software for freelancers and small businesses invoicing &amp; accounting accounting &amp; invoicing invoicing accounting expense tracking time tracking payment processing">
+  <h3>FreshBooks</h3>
+  <p class="card-cat">Work &amp; Productivity &middot; Accounting &amp; Invoicing</p>
+  <p class="card-desc">Cloud accounting and invoicing software for freelancers and small businesses</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>No free plan - paid plans (Lite, Plus, Premium) with a free trial and 30-day money-back guarantee</dd></div>
+    <div><dt>Paid from</dt><dd>$23 USD (per month, list price)</dd></div>
+    <div><dt>Score</dt><dd>71 / 100</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-05</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="invoicing">Invoicing</button> <button type="button" class="tag-chip" data-function="accounting">Accounting</button> <button type="button" class="tag-chip" data-function="expense-tracking">Expense tracking</button> <button type="button" class="tag-chip" data-function="time-tracking">Time tracking</button> <button type="button" class="tag-chip" data-function="payment-processing">Payment processing</button></p>
+  <p><a class="official-link" href="https://www.freshbooks.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-online-courses-moocs" aria-labelledby="h-cat-online-courses-moocs">
+  <p class="path-label">Learning</p>
+  <h2 id="h-cat-online-courses-moocs">Online Courses &amp; MOOCs</h2>
+  <div class="grid">
+<article class="card" data-path="Learning" data-category="Online Courses &amp; MOOCs" data-functions="online-courses practice-exercises" data-search="khan academy free nonprofit learning platform with courses, lessons and practice across school subjects online courses online courses &amp; moocs online courses practice exercises">
   <h3>Khan Academy</h3>
-  <p class="card-cat">Learning &middot; Online courses</p>
+  <p class="card-cat">Learning &middot; Online Courses &amp; MOOCs</p>
   <p class="card-desc">Free nonprofit learning platform with courses, lessons and practice across school subjects</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - free for learners, teachers and families: high-quality content across all subjects, practice and mastery-based learning</dd></div>
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="online-courses">Online courses</button> <button type="button" class="tag-chip" data-function="practice-exercises">Practice exercises</button></p>
   <p><a class="official-link" href="https://www.khanacademy.org" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="Learning" data-search="coursera online learning platform offering courses, specializations, professional certificates and degrees from universities and companies online courses">
+<article class="card" data-path="Learning" data-category="Online Courses &amp; MOOCs" data-functions="online-courses certificates practice-exercises" data-search="coursera online learning platform offering courses, specializations, professional certificates and degrees from universities and companies online courses online courses &amp; moocs online courses certificates practice exercises">
   <h3>Coursera</h3>
-  <p class="card-cat">Learning &middot; Online courses</p>
+  <p class="card-cat">Learning &middot; Online Courses &amp; MOOCs</p>
   <p class="card-desc">Online learning platform offering courses, Specializations, Professional Certificates and degrees from universities and companies</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - free courses and a free preview of the first module of many courses; certificates and graded work require payment</dd></div>
@@ -336,11 +500,36 @@
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="online-courses">Online courses</button> <button type="button" class="tag-chip" data-function="certificates">Certificates</button> <button type="button" class="tag-chip" data-function="practice-exercises">Practice exercises</button></p>
   <p><a class="official-link" href="https://www.coursera.org" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="Learning" data-search="skillshare online learning community with project-based classes in creative and practical skills creative classes">
+  </div>
+</section>
+<section class="category" id="cat-language-learning" aria-labelledby="h-cat-language-learning">
+  <p class="path-label">Learning</p>
+  <h2 id="h-cat-language-learning">Language Learning</h2>
+  <div class="grid">
+<article class="card" data-path="Learning" data-category="Language Learning" data-functions="language-learning practice-exercises" data-search="duolingo gamified language-learning app with short daily lessons language learning language learning language learning practice exercises">
+  <h3>Duolingo</h3>
+  <p class="card-cat">Learning &middot; Language Learning</p>
+  <p class="card-desc">Gamified language-learning app with short daily lessons</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - all language courses are free; free tier includes ads and a daily energy limit</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="language-learning">Language learning</button> <button type="button" class="tag-chip" data-function="practice-exercises">Practice exercises</button></p>
+  <p><a class="official-link" href="https://www.duolingo.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-creative-skills-classes" aria-labelledby="h-cat-creative-skills-classes">
+  <p class="path-label">Learning</p>
+  <h2 id="h-cat-creative-skills-classes">Creative Skills Classes</h2>
+  <div class="grid">
+<article class="card" data-path="Learning" data-category="Creative Skills Classes" data-functions="skill-classes online-courses" data-search="skillshare online learning community with project-based classes in creative and practical skills creative classes creative skills classes skill classes online courses">
   <h3>Skillshare</h3>
-  <p class="card-cat">Learning &middot; Creative classes</p>
+  <p class="card-cat">Learning &middot; Creative Skills Classes</p>
   <p class="card-desc">Online learning community with project-based classes in creative and practical skills</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>No permanent free plan - 7-day free trial for new members, after which the annual membership begins and is billed for the year in full</dd></div>
@@ -348,68 +537,55 @@
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="skill-classes">Skill classes</button> <button type="button" class="tag-chip" data-function="online-courses">Online courses</button></p>
   <p><a class="official-link" href="https://www.skillshare.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
   </div>
 </section>
-<section class="category" id="products" aria-labelledby="h-products">
-  <h2 id="h-products">Products</h2>
-  <p class="empty">No verified listings in this category yet.</p>
-</section>
-<section class="category" id="services" aria-labelledby="h-services">
-  <h2 id="h-services">Services</h2>
+<section class="category" id="cat-scheduling-booking" aria-labelledby="h-cat-scheduling-booking">
+  <p class="path-label">Services</p>
+  <h2 id="h-cat-scheduling-booking">Scheduling &amp; Booking</h2>
   <div class="grid">
-<article class="card" data-category="Services" data-search="calendly online scheduling service that lets people book meetings through a personal booking page scheduling">
+<article class="card" data-path="Services" data-category="Scheduling &amp; Booking" data-functions="appointment-scheduling calendar-management" data-search="calendly online scheduling service that lets people book meetings through a personal booking page scheduling scheduling &amp; booking appointment scheduling calendar management">
   <h3>Calendly</h3>
-  <p class="card-cat">Services &middot; Scheduling</p>
+  <p class="card-cat">Services &middot; Scheduling &amp; Booking</p>
   <p class="card-desc">Online scheduling service that lets people book meetings through a personal booking page</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - always free: one event type, one calendar connection, one-on-one scheduling, customisable booking page, browser extension</dd></div>
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="appointment-scheduling">Appointment scheduling</button> <button type="button" class="tag-chip" data-function="calendar-management">Calendar management</button></p>
   <p><a class="official-link" href="https://calendly.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="Services" data-search="mailchimp email marketing platform for creating campaigns and managing audiences email marketing">
+  </div>
+</section>
+<section class="category" id="cat-email-marketing" aria-labelledby="h-cat-email-marketing">
+  <p class="path-label">Services</p>
+  <h2 id="h-cat-email-marketing">Email Marketing</h2>
+  <div class="grid">
+<article class="card" data-path="Services" data-category="Email Marketing" data-functions="email-campaigns marketing-automation" data-search="mailchimp email marketing platform for creating campaigns and managing audiences email marketing email marketing email campaigns marketing automation">
   <h3>Mailchimp</h3>
-  <p class="card-cat">Services &middot; Email marketing</p>
+  <p class="card-cat">Services &middot; Email Marketing</p>
   <p class="card-desc">Email marketing platform for creating campaigns and managing audiences</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Free Marketing plan: up to 250 contacts and 500 sends per month with a daily send limit of 250; 1 audience; 1 seat</dd></div>
     <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
-  <p class="referral-label">Referral link: we may earn a commission at no extra cost to you. This does not affect our ranking.</p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="email-campaigns">Email campaigns</button> <button type="button" class="tag-chip" data-function="marketing-automation">Marketing automation</button></p>
+  <p class="referral-label">Ad — Referral link: we earn a commission if you buy through this link. This does not affect our ranking.</p>
   <p><a class="official-link" href="https://mailchimp.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-<article class="card" data-category="Services" data-search="shopify hosted e-commerce platform for creating an online store and selling in person and online e-commerce platform">
-  <h3>Shopify</h3>
-  <p class="card-cat">Services &middot; E-commerce platform</p>
-  <p class="card-desc">Hosted e-commerce platform for creating an online store and selling in person and online</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>No free plan - 3-day free trial with no credit card, then $1/month for the first 3 months on most plans before standard pricing</dd></div>
-    <div><dt>Paid from</dt><dd>$39 USD (per month billed monthly)</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p class="referral-label">Referral link: we may earn a commission at no extra cost to you. This does not affect our ranking.</p>
-  <p><a class="official-link" href="https://www.shopify.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="Services" data-search="fiverr online marketplace where freelancers sell fixed-price digital services (gigs) to clients freelance marketplace">
-  <h3>Fiverr</h3>
-  <p class="card-cat">Services &middot; Freelance marketplace</p>
-  <p class="card-desc">Online marketplace where freelancers sell fixed-price digital services (Gigs) to clients</p>
-  <dl class="card-facts">
-    <div><dt>Free tier</dt><dd>Yes - free to join, browse and order: buyers pay the Gig price plus a service fee; freelancers list Gigs at no upfront cost and keep 80% of each completed order</dd></div>
-    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
-  </dl>
-  <p class="badge-row"><span class="badge">Research only</span></p>
-  <p class="referral-label">Referral link: we may earn a commission at no extra cost to you. This does not affect our ranking.</p>
-  <p><a class="official-link" href="https://www.fiverr.com" target="_blank" rel="noopener">Visit official website</a></p>
-</article>
-<article class="card" data-category="Services" data-search="buffer social media management tool for planning, scheduling and analysing posts across channels">
+  </div>
+</section>
+<section class="category" id="cat-social-media-management" aria-labelledby="h-cat-social-media-management">
+  <p class="path-label">Services</p>
+  <h2 id="h-cat-social-media-management">Social Media Management</h2>
+  <div class="grid">
+<article class="card" data-path="Services" data-category="Social Media Management" data-functions="social-media-scheduling social-media-analytics ai-writing" data-search="buffer social media management tool for planning, scheduling and analysing posts across channels social media management social media scheduling social media analytics ai writing">
   <h3>Buffer</h3>
-  <p class="card-cat">Services &middot; Social media management</p>
+  <p class="card-cat">Services &middot; Social Media Management</p>
   <p class="card-desc">Social media management tool for planning, scheduling and analysing posts across channels</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Free forever: connect up to 3 channels, 10 scheduled posts per channel, 100 ideas, 1 user account, AI Assistant included</dd></div>
@@ -418,12 +594,18 @@
     <div><dt>Last checked</dt><dd>2026-12-05</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="social-media-scheduling">Social media scheduling</button> <button type="button" class="tag-chip" data-function="social-media-analytics">Social media analytics</button> <button type="button" class="tag-chip" data-function="ai-writing">AI writing</button></p>
   <p><a class="official-link" href="https://buffer.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-
-<article class="card" data-category="Services" data-search="hubspot free crm platform with marketing, sales and service tools for growing businesses crm &amp; marketing">
+  </div>
+</section>
+<section class="category" id="cat-crm-marketing-platforms" aria-labelledby="h-cat-crm-marketing-platforms">
+  <p class="path-label">Services</p>
+  <h2 id="h-cat-crm-marketing-platforms">CRM &amp; Marketing Platforms</h2>
+  <div class="grid">
+<article class="card" data-path="Services" data-category="CRM &amp; Marketing Platforms" data-functions="crm lead-management email-campaigns live-chat appointment-scheduling" data-search="hubspot free crm platform with marketing, sales and service tools for growing businesses crm &amp; marketing crm &amp; marketing platforms crm lead management email campaigns live chat appointment scheduling">
   <h3>HubSpot</h3>
-  <p class="card-cat">Services &middot; CRM &amp; marketing</p>
+  <p class="card-cat">Services &middot; CRM &amp; Marketing Platforms</p>
   <p class="card-desc">Free CRM platform with marketing, sales and service tools for growing businesses</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>Yes - Free tools: Smart CRM with up to 1,000 contacts, up to 2 users, no time limit, live chat and reporting dashboards</dd></div>
@@ -432,12 +614,57 @@
     <div><dt>Last checked</dt><dd>2026-12-04</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="crm">CRM</button> <button type="button" class="tag-chip" data-function="lead-management">Lead management</button> <button type="button" class="tag-chip" data-function="email-campaigns">Email campaigns</button> <button type="button" class="tag-chip" data-function="live-chat">Live chat</button> <button type="button" class="tag-chip" data-function="appointment-scheduling">Appointment scheduling</button></p>
   <p><a class="official-link" href="https://www.hubspot.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-
-<article class="card" data-category="Services" data-search="stripe payments platform for accepting online and in-person payments, billing and invoicing">
+  </div>
+</section>
+<section class="category" id="cat-freelance-marketplaces" aria-labelledby="h-cat-freelance-marketplaces">
+  <p class="path-label">Services</p>
+  <h2 id="h-cat-freelance-marketplaces">Freelance Marketplaces</h2>
+  <div class="grid">
+<article class="card" data-path="Services" data-category="Freelance Marketplaces" data-functions="freelance-hiring payment-processing" data-search="fiverr online marketplace where freelancers sell fixed-price digital services (gigs) to clients freelance marketplace freelance marketplaces freelance hiring payment processing">
+  <h3>Fiverr</h3>
+  <p class="card-cat">Services &middot; Freelance Marketplaces</p>
+  <p class="card-desc">Online marketplace where freelancers sell fixed-price digital services (Gigs) to clients</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>Yes - free to join, browse and order: buyers pay the Gig price plus a service fee; freelancers list Gigs at no upfront cost and keep 80% of each completed order</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="freelance-hiring">Freelance hiring</button> <button type="button" class="tag-chip" data-function="payment-processing">Payment processing</button></p>
+  <p class="referral-label">Ad — Referral link: we earn a commission if you buy through this link. This does not affect our ranking.</p>
+  <p><a class="official-link" href="https://www.fiverr.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-e-commerce-online-stores" aria-labelledby="h-cat-e-commerce-online-stores">
+  <p class="path-label">Services</p>
+  <h2 id="h-cat-e-commerce-online-stores">E-commerce &amp; Online Stores</h2>
+  <div class="grid">
+<article class="card" data-path="Services" data-category="E-commerce &amp; Online Stores" data-functions="online-store point-of-sale payment-processing" data-search="shopify hosted e-commerce platform for creating an online store and selling in person and online e-commerce platform e-commerce &amp; online stores online store point of sale payment processing">
+  <h3>Shopify</h3>
+  <p class="card-cat">Services &middot; E-commerce &amp; Online Stores</p>
+  <p class="card-desc">Hosted e-commerce platform for creating an online store and selling in person and online</p>
+  <dl class="card-facts">
+    <div><dt>Free tier</dt><dd>No free plan - 3-day free trial with no credit card, then $1/month for the first 3 months on most plans before standard pricing</dd></div>
+    <div><dt>Paid from</dt><dd>$39 USD (per month billed monthly)</dd></div>
+    <div><dt>Last checked</dt><dd>2026-12-03</dd></div>
+  </dl>
+  <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="online-store">Online store</button> <button type="button" class="tag-chip" data-function="point-of-sale">Point of sale</button> <button type="button" class="tag-chip" data-function="payment-processing">Payment processing</button></p>
+  <p class="referral-label">Ad — Referral link: we earn a commission if you buy through this link. This does not affect our ranking.</p>
+  <p><a class="official-link" href="https://www.shopify.com" target="_blank" rel="noopener">Visit official website</a></p>
+</article>
+  </div>
+</section>
+<section class="category" id="cat-payments-checkout" aria-labelledby="h-cat-payments-checkout">
+  <p class="path-label">Services</p>
+  <h2 id="h-cat-payments-checkout">Payments &amp; Checkout</h2>
+  <div class="grid">
+<article class="card" data-path="Services" data-category="Payments &amp; Checkout" data-functions="payment-processing invoicing" data-search="stripe payments platform for accepting online and in-person payments, billing and invoicing payments &amp; checkout payment processing invoicing">
   <h3>Stripe</h3>
-  <p class="card-cat">Services &middot; Payments</p>
+  <p class="card-cat">Services &middot; Payments &amp; Checkout</p>
   <p class="card-desc">Payments platform for accepting online and in-person payments, billing and invoicing</p>
   <dl class="card-facts">
     <div><dt>Free tier</dt><dd>No subscription free tier - pay-as-you-go Standard pricing: no setup fees, monthly fees or hidden fees; 2.9% + 30 cents per successful domestic card transaction</dd></div>
@@ -445,9 +672,9 @@
     <div><dt>Last checked</dt><dd>2026-12-04</dd></div>
   </dl>
   <p class="badge-row"><span class="badge">Research only</span></p>
+  <p class="card-tags"><span class="card-tags-label">Functions:</span> <button type="button" class="tag-chip" data-function="payment-processing">Payment processing</button> <button type="button" class="tag-chip" data-function="invoicing">Invoicing</button></p>
   <p><a class="official-link" href="https://stripe.com" target="_blank" rel="noopener">Visit official website</a></p>
 </article>
-
   </div>
 </section>
   </div>
