@@ -169,15 +169,37 @@ body{background:
 .site-nav{position:relative;z-index:2}
 .site-nav a{background:#fffaf0;border:2px dashed var(--clay);border-radius:999px;
  padding:.35rem 1rem;box-shadow:0 3px 0 rgba(120,80,40,.35)}
-.hero-guides{position:relative;z-index:2;display:flex;justify-content:center;gap:.6rem;
- flex-wrap:wrap;margin:1.4rem auto 0;max-width:760px}
-.hero-guides figure{margin:0;width:clamp(86px,17vw,132px);text-align:center}
-.hero-guides img,.guide-peek img{width:100%;aspect-ratio:1;object-fit:cover;display:block;
- border-radius:58% 42% 55% 45%/48% 55% 45% 52%;border:5px solid #fffaf0;
+/* Guides: full square bust portraits, never cropped. Explicit square
+   sizing + object-fit:contain keeps the whole character visible on
+   every screen (fixes tall narrow ovals seen on mobile 2026-12-19). */
+.hero-guides{position:relative;z-index:2;display:grid;
+ grid-template-columns:repeat(5,minmax(0,1fr));align-items:start;
+ gap:clamp(.35rem,1.6vw,.7rem);margin:1.4rem auto 0;max-width:720px;width:100%}
+.hero-guides figure{margin:0;min-width:0;text-align:center;
+ animation:guide-bob 3.6s ease-in-out infinite;will-change:transform}
+.hero-guides figure:nth-child(2){animation-delay:.45s}
+.hero-guides figure:nth-child(3){animation-delay:.9s}
+.hero-guides figure:nth-child(4){animation-delay:1.35s}
+.hero-guides figure:nth-child(5){animation-delay:1.8s}
+.hero-guides img,.guide-peek img,.site-footer img{
+ width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;object-position:center;
+ display:block;background:#fdf6e3;padding:4%;
+ border-radius:42% 58% 55% 45%/48% 45% 55% 52%;
+ border:5px solid #fffaf0;
  box-shadow:0 10px 22px rgba(90,60,25,.35),inset 0 0 0 2px rgba(160,120,70,.25)}
-.hero-guides figcaption{font-weight:800;color:var(--moss-d);margin-top:.35rem;font-size:.92rem}
-.hero-guides figure:nth-child(odd){transform:rotate(-3deg) translateY(6px)}
-.hero-guides figure:nth-child(even){transform:rotate(2.5deg)}
+.hero-guides figcaption{font-weight:800;color:var(--moss-d);margin-top:.35rem;
+ font-size:clamp(.72rem,2.6vw,.95rem);line-height:1.15}
+.hero-guides figure:hover{animation:guide-wave .7s ease-in-out}
+@keyframes guide-bob{0%,100%{transform:translateY(0) rotate(-1.6deg)}
+ 50%{transform:translateY(-9px) rotate(1.6deg)}}
+@keyframes guide-wave{0%,100%{transform:rotate(0) translateY(0) scale(1)}
+ 25%{transform:rotate(-6deg) translateY(-8px) scale(1.06)}
+ 55%{transform:rotate(6deg) translateY(-8px) scale(1.06)}
+ 80%{transform:rotate(-3deg) translateY(-4px) scale(1.03)}}
+@keyframes peek-bob{0%,100%{transform:translateY(0) rotate(-2deg)}
+ 50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes bubble-pop{0%{transform:scale(.82);opacity:0}
+ 60%{transform:scale(1.05);opacity:1}100%{transform:scale(1);opacity:1}}
 main{position:relative}
 .intro,.search-panel{background:rgba(255,250,240,.88);border:2px solid #e5d2ac;
  border-radius:28px 34px 26px 38px/34px 26px 38px 28px;padding:1.4rem 1.5rem;
@@ -204,23 +226,35 @@ main{position:relative}
 .tag-chip{background:#fdf0d5}
 .guide-peek{display:flex;align-items:center;gap:1.1rem;margin:2.8rem 0 .4rem;
  max-width:640px}
-.guide-peek img{width:118px;flex:0 0 118px}
+.guide-peek img{width:128px;height:128px;flex:0 0 128px}
+.guide-peek.in img{animation:peek-bob 3.8s ease-in-out infinite}
+.guide-peek.right.in img{animation-delay:.6s}
+.guide-peek.in .bubble{animation:bubble-pop .55s cubic-bezier(.2,1.4,.4,1) .15s both}
+.guide-peek.right .bubble{transform-origin:right center}
+.guide-peek .bubble{transform-origin:left center}
 .guide-peek.right{margin-left:auto;flex-direction:row-reverse;text-align:right}
 .guide-peek .bubble{background:#fffaf0;border:2px dashed var(--clay);color:var(--ink);
  border-radius:22px;padding:.8rem 1.1rem;font-weight:600;box-shadow:0 8px 20px rgba(110,75,35,.18)}
 .guide-peek .bubble b{color:var(--clay)}
 .site-footer{position:relative;border-top:none;margin-top:3rem;padding:3.2rem 1rem 2rem;
  background:linear-gradient(180deg,transparent,#dfe8c9 30%,#b9cf9d);color:#33452c}
-.site-footer img{width:96px;border-radius:58% 42% 55% 45%/48% 55% 45% 52%;
- border:5px solid #fffaf0;box-shadow:0 10px 22px rgba(70,90,50,.35)}
+.site-footer img{width:104px;height:104px;margin:0 auto;
+ animation:peek-bob 4s ease-in-out infinite}
 /* scroll surprises — only when JS adds .js; content visible without JS */
 .js .reveal{opacity:0;transform:translateY(34px) rotate(-1deg)}
 .js .reveal.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,1.4,.4,1)}
 .js .guide-peek.reveal{transform:translateX(-46px) rotate(-4deg)}
 .js .guide-peek.right.reveal{transform:translateX(46px) rotate(4deg)}
 .js .guide-peek.reveal.in{transform:none}
-@media (max-width:600px){.guide-peek img{width:86px;flex-basis:86px}
- .hero-guides figure{width:29vw}.intro,.search-panel{padding:1.1rem}}
+@media (max-width:600px){
+ .hero-guides{gap:.3rem;max-width:100%}
+ .hero-guides img{border-width:3px;padding:3%}
+ .guide-peek{gap:.7rem}
+ .guide-peek img{width:92px;height:92px;flex-basis:92px;border-width:3px}
+ .guide-peek .bubble{font-size:.95rem;padding:.65rem .8rem}
+ .intro,.search-panel{padding:1.1rem}}
 @media (prefers-reduced-motion:reduce){
  .js .reveal{opacity:1;transform:none;transition:none}
- .card{transition:none}.card:hover{transform:none}}
+ .card{transition:none}.card:hover{transform:none}
+ .hero-guides figure,.hero-guides figure:hover,.guide-peek.in img,
+ .guide-peek.in .bubble,.site-footer img{animation:none}}
