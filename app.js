@@ -74,3 +74,16 @@
   });
   apply();
 })();
+
+// Wonder Atlas World scroll surprises: guides peek in as you scroll.
+(function(){
+  "use strict";
+  document.documentElement.classList.add("js");
+  var els=document.querySelectorAll(".guide-peek,.category,.card");
+  els.forEach(function(e){e.classList.add("reveal")});
+  if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches){
+    els.forEach(function(e){e.classList.add("in")});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){
+    if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}})},{threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();

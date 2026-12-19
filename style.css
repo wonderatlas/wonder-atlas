@@ -148,3 +148,79 @@ main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem 2.5rem; }
 
 /* Filtering relies on the hidden attribute; .card display:flex would override it. */
 [hidden] { display: none !important; }
+
+/* ===== Wonder Atlas World — papier-mâché storybook redesign (2026-12-19) =====
+   Original adaptation inspired by a reference reel: five plush guides hidden
+   around the page as scroll surprises. Same catalogue, copy and filters. */
+:root{--paper:#f7ead2;--paper2:#efe0c3;--moss:#5b7f4e;--moss-d:#3d5c34;--clay:#c96f3b;--sky:#bcd9e8;--plum:#6b4a71}
+body{background:
+ radial-gradient(900px 500px at 15% -5%,#fff6df 0,transparent 60%),
+ radial-gradient(800px 600px at 90% 10%,#f3ddba 0,transparent 55%),
+ repeating-radial-gradient(circle at 30% 40%,rgba(160,120,70,.05) 0 2px,transparent 2px 7px),
+ linear-gradient(180deg,#f9efdb,#f3e3c6 40%,#eeddc0);}
+.site-header{position:relative;overflow:hidden;border-bottom:none;padding:2.6rem 1rem 3.4rem;
+ background:linear-gradient(180deg,#cfe6ef,#e9f0dc 55%,#f7ead2);}
+.site-header::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-38px;height:90px;
+ background:radial-gradient(60% 100% at 20% 100%,var(--moss) 98%,transparent),
+ radial-gradient(55% 100% at 75% 100%,#6f945c 98%,transparent);opacity:.9}
+.brand{position:relative;z-index:2;font-size:clamp(2rem,6vw,3.4rem);color:var(--blue-dark);
+ text-shadow:2px 3px 0 #fff3d6,4px 6px 0 rgba(201,111,59,.35)}
+.tagline{position:relative;z-index:2;color:var(--clay);font-size:1.2rem}
+.site-nav{position:relative;z-index:2}
+.site-nav a{background:#fffaf0;border:2px dashed var(--clay);border-radius:999px;
+ padding:.35rem 1rem;box-shadow:0 3px 0 rgba(120,80,40,.35)}
+.hero-guides{position:relative;z-index:2;display:flex;justify-content:center;gap:.6rem;
+ flex-wrap:wrap;margin:1.4rem auto 0;max-width:760px}
+.hero-guides figure{margin:0;width:clamp(86px,17vw,132px);text-align:center}
+.hero-guides img,.guide-peek img{width:100%;aspect-ratio:1;object-fit:cover;display:block;
+ border-radius:58% 42% 55% 45%/48% 55% 45% 52%;border:5px solid #fffaf0;
+ box-shadow:0 10px 22px rgba(90,60,25,.35),inset 0 0 0 2px rgba(160,120,70,.25)}
+.hero-guides figcaption{font-weight:800;color:var(--moss-d);margin-top:.35rem;font-size:.92rem}
+.hero-guides figure:nth-child(odd){transform:rotate(-3deg) translateY(6px)}
+.hero-guides figure:nth-child(even){transform:rotate(2.5deg)}
+main{position:relative}
+.intro,.search-panel{background:rgba(255,250,240,.88);border:2px solid #e5d2ac;
+ border-radius:28px 34px 26px 38px/34px 26px 38px 28px;padding:1.4rem 1.5rem;
+ box-shadow:0 12px 28px rgba(110,75,35,.16)}
+.intro h1{font-size:clamp(1.5rem,4vw,2.2rem)}
+#search-input{border-radius:999px;border-color:var(--moss);background:#fffdf6;
+ box-shadow:inset 0 3px 8px rgba(120,90,50,.15)}
+.filter-btn{border-color:var(--moss);color:var(--moss-d);background:#fffaf0;
+ box-shadow:0 3px 0 rgba(90,110,70,.4)}
+.filter-btn.is-active{background:var(--moss);color:#fff}
+.filter-field select{border-radius:16px;border-color:var(--moss);background:#fffdf6}
+.category{margin-top:2.6rem}
+.category h2{border-bottom:none;color:var(--blue-dark);display:inline-block;
+ background:linear-gradient(180deg,transparent 62%,#f2cf8b 62%);padding:0 .4rem .15rem;
+ border-radius:8px}
+.path-label{color:var(--clay)}
+.card{border:2px solid #e8d5ae;border-top:8px solid var(--clay);
+ border-radius:24px 30px 22px 32px/30px 22px 32px 24px;background:#fffdf7;
+ box-shadow:0 10px 24px rgba(110,75,35,.14);transition:transform .25s ease,box-shadow .25s ease}
+.card:nth-child(3n+2){border-top-color:var(--moss)}
+.card:nth-child(3n){border-top-color:var(--gold)}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 18px 34px rgba(110,75,35,.22)}
+.badge{background:#e7f0dd;border-color:var(--moss);color:var(--moss-d)}
+.tag-chip{background:#fdf0d5}
+.guide-peek{display:flex;align-items:center;gap:1.1rem;margin:2.8rem 0 .4rem;
+ max-width:640px}
+.guide-peek img{width:118px;flex:0 0 118px}
+.guide-peek.right{margin-left:auto;flex-direction:row-reverse;text-align:right}
+.guide-peek .bubble{background:#fffaf0;border:2px dashed var(--clay);color:var(--ink);
+ border-radius:22px;padding:.8rem 1.1rem;font-weight:600;box-shadow:0 8px 20px rgba(110,75,35,.18)}
+.guide-peek .bubble b{color:var(--clay)}
+.site-footer{position:relative;border-top:none;margin-top:3rem;padding:3.2rem 1rem 2rem;
+ background:linear-gradient(180deg,transparent,#dfe8c9 30%,#b9cf9d);color:#33452c}
+.site-footer img{width:96px;border-radius:58% 42% 55% 45%/48% 55% 45% 52%;
+ border:5px solid #fffaf0;box-shadow:0 10px 22px rgba(70,90,50,.35)}
+/* scroll surprises — only when JS adds .js; content visible without JS */
+.js .reveal{opacity:0;transform:translateY(34px) rotate(-1deg)}
+.js .reveal.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,1.4,.4,1)}
+.js .guide-peek.reveal{transform:translateX(-46px) rotate(-4deg)}
+.js .guide-peek.right.reveal{transform:translateX(46px) rotate(4deg)}
+.js .guide-peek.reveal.in{transform:none}
+@media (max-width:600px){.guide-peek img{width:86px;flex-basis:86px}
+ .hero-guides figure{width:29vw}.intro,.search-panel{padding:1.1rem}}
+@media (prefers-reduced-motion:reduce){
+ .js .reveal{opacity:1;transform:none;transition:none}
+ .card{transition:none}.card:hover{transform:none}}
