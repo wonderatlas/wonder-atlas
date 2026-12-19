@@ -258,3 +258,30 @@ main{position:relative}
  .card{transition:none}.card:hover{transform:none}
  .hero-guides figure,.hero-guides figure:hover,.guide-peek.in img,
  .guide-peek.in .bubble,.site-footer img{animation:none}}
+
+/* Mobile fixes 2026-12-19 (verified live): bobbing, dropdown, pill clicks.
+   1) Bob moved figure->img: figure:hover wave was replacing the infinite
+      bob (sticky hover on touch left guides static). Separate elements
+      let both run; peek bob no longer waits for .in.
+   2) Select overflow: flex item min-content = longest option; allow shrink.
+   3) Decorative layers never intercept taps; search panel stacked above. */
+html,body{overflow-x:clip}
+.site-header::after{pointer-events:none}
+.hero-guides figure{animation:none}
+.hero-guides img{animation:guide-bob 3.2s ease-in-out infinite;will-change:transform}
+.hero-guides figure:nth-child(2) img{animation-delay:.4s}
+.hero-guides figure:nth-child(3) img{animation-delay:.8s}
+.hero-guides figure:nth-child(4) img{animation-delay:1.2s}
+.hero-guides figure:nth-child(5) img{animation-delay:1.6s}
+.guide-peek{pointer-events:none}
+.guide-peek img{animation:peek-bob 3.6s ease-in-out infinite;will-change:transform}
+.guide-peek.right img{animation-delay:.6s}
+.search-panel{position:relative;z-index:5}
+.filters{position:relative;z-index:6}
+.filter-btn{position:relative;z-index:6;pointer-events:auto}
+.filter-selects{width:100%}
+.filter-field{flex:1 1 240px;min-width:0;max-width:100%}
+.filter-field select{display:block;width:100%;min-width:0;max-width:100%}
+@media (max-width:600px){.filter-field{flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){
+ .hero-guides img,.guide-peek img{animation:none}}
